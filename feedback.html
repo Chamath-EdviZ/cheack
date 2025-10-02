@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact & Feedback</title>
+  <link rel="stylesheet" href="/css/feedback.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🌱 GreenBite</div>
+    <nav class="nav-menu">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Healthy Recipes</a></li>
+        <li><a href="calculator.html">Calorie Calculator</a></li>
+        <li><a href="workout.html">Workout Generator</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="feedback.html" class="active">Contact & Feedback</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <input type="text" placeholder="Search recipes...">
+      <button class="btn login">Login</button>
+      <button class="btn signup">Sign Up</button>
+    </div>
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Contact Form & Map -->
+    <section class="contact-section">
+      <div class="form-container">
+        <h2>Get in Touch</h2>
+        <p>Have questions, suggestions, or just want to say hello? Fill out the form below!</p>
+        <form id="contactForm">
+          <input type="text" id="name" placeholder="Name" required>
+          <input type="email" id="email" placeholder="Email" required>
+          <textarea id="message" placeholder="Message" required></textarea>
+          <button type="submit">Send Message</button>
+        </form>
+        <p id="formStatus"></p>
+      </div>
+
+      <div class="map-container">
+        <h2>Find Us</h2>
+        <div class="map-placeholder">📍 GreenBite HQ</div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+      <h2>Frequently Asked Questions</h2>
+      <div class="accordion">
+        <div class="accordion-item">
+          <button class="accordion-header">What is GreenBite all about?</button>
+          <div class="accordion-body">GreenBite is your partner in holistic wellness.</div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">How does the Workout Generator work?</button>
+          <div class="accordion-body">It creates personalized workouts based on your preferences.</div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">What kind of mindfulness exercises are available?</button>
+          <div class="accordion-body">You can access breathing exercises, meditation, and Pomodoro focus sessions.</div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">Is GreenBite free to use?</button>
+          <div class="accordion-body">Yes! You can enjoy all features for free.</div>
+        </div>
+        <div class="accordion-item">
+          <button class="accordion-header">How can I provide feedback or report a bug?</button>
+          <div class="accordion-body">Use this form or email us at support@greenbite.com.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Other Ways -->
+    <section class="other-ways">
+      <h2>Other Ways to Connect</h2>
+      <p>📧 Email Us: support@greenbite.com</p>
+      <p>📞 Call Us: +1 (555) 123-4567</p>
+      <p>📍 Visit Our HQ: 123 Wellness Drive, Green Valley, CA 90210</p>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="#">Resources</a>
+      <a href="#">Legal</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <p>&copy; 2025 GreenBite | Healthy Living for Everyone</p>
+  </footer>
+
+
+  <script src="/js/feedback.js"></script>
+</body>
+</html>

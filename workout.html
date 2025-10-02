@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Workout Generator</title>
+  <link rel="stylesheet" href="/css/workout.css">
+  <script defer src="/js/workout.js"></script>
+
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🌱 GreenBite</div>
+    <nav class="nav-menu">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Healthy Recipes</a></li>
+        <li><a href="calculator.html">Calorie Calculator</a></li>
+        <li><a href="workout.html" class="active">Workout Generator</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="feedback.html">Contact & Feedback</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <input type="text" placeholder="Search recipes...">
+      <button class="btn login">Login</button>
+      <button class="btn signup">Sign Up</button>
+    </div>
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <!-- Main Section -->
+  <section class="workout-section">
+    <!-- Left Side Form -->
+    <div class="form-container">
+      <h2>Craft Your Perfect Workout</h2>
+      <form id="workoutForm">
+        <label for="bodyPart">Body Part</label>
+        <select id="bodyPart" required>
+          <option value="fullbody">Full Body</option>
+          <option value="arms">Arms</option>
+          <option value="legs">Legs</option>
+        </select>
+
+        <label for="equipment">Equipment</label>
+        <select id="equipment" required>
+          <option value="none">None</option>
+          <option value="dumbbells">Dumbbells</option>
+          <option value="bands">Resistance Bands</option>
+        </select>
+
+        <label for="intensity">Intensity Level</label>
+        <select id="intensity" required>
+          <option value="low">Low</option>
+          <option value="medium" selected>Medium</option>
+          <option value="high">High</option>
+        </select>
+
+        <button type="submit" class="generate-btn">Generate Workout</button>
+      </form>
+
+      <button id="loadLastWorkout" class="secondary-btn">Load Last Workout</button>
+    </div>
+
+    <!-- Right Side Result -->
+    <div class="result-container">
+      <h2>Your Generated Workout</h2>
+      <div id="generatedWorkout"></div>
+      <div id="workoutHistory"></div>
+    </div>
+  </section>
+
+  
+  <footer>
+    <div class="footer-links">
+      <a href="#">Resources</a>
+      <a href="#">Legal</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <p>&copy; 2025 GreenBite | Healthy Living for Everyone</p>
+  </footer>
+
+  <script src="workout.js"></script>
+</body>
+</html>

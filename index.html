@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GreenBite - Home</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <script defer src="/js/script.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🌱 GreenBite</div>
+    <nav class="nav-menu">
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="recipes.html">Healthy Recipes</a></li>
+        <li><a href="calculator.html">Calorie Calculator</a></li>
+        <li><a href="workout.html">Workout Generator</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="feedback.html">Contact & Feedback</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <input type="text" placeholder="Search recipes...">
+      <button class="btn login">Login</button>
+      <button class="btn signup">Sign Up</button>
+    </div>
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1 id="heroQuote">Live Better with <span class="highlight">GREENBITE</span></h1>
+      <p>Your journey to a healthier you starts here, with delicious food and smart choices.</p>
+      <div class="hero-buttons">
+        <button class="btn primary">View Recipes</button>
+        <button class="btn secondary">Calculate Nutrition</button>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="https://picsum.photos/400/400?fitness" alt="Healthy Lifestyle">
+    </div>
+  </section>
+
+  <!-- Daily Health Tip -->
+<section class="daily-tip">
+  <span class="badge">✅ Daily Health Tip</span>
+  <div class="tip-carousel">
+    <button class="tip-btn" id="prevTip">←</button>
+    <p id="dailyTip">Loading tip...</p>
+    <button class="tip-btn" id="nextTip">→</button>
+  </div>
+</section>
+
+  <!-- Features -->
+  <section class="features">
+  <h2>Explore Our Features</h2>
+  <div class="feature-cards" id="featureCards">
+  </div>
+</section>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <h2>Join Our Community</h2>
+    <p>Get the latest health tips, recipes, and exclusive content delivered to your inbox.</p>
+    <form id="newsletterForm">
+      <input type="email" id="emailInput" placeholder="Enter your email" required>
+      <button type="submit" class="btn subscribe">Subscribe</button>
+    </form>
+    <p id="subscribeMessage"></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="#">Resources</a>
+      <a href="#">Legal</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <p>&copy; 2025 GreenBite | Healthy Living for Everyone</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
+

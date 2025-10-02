@@ -1,0 +1,112 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px 40px;
+  border-bottom: 1px solid #eee;
+}
+.navbar nav a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #555;
+}
+.navbar nav a.active {
+  color: #2ecc71;
+}
+
+/* Contact section */
+.contact-section {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px;
+  gap: 30px;
+}
+.form-container, .map-container {
+  flex: 1;
+  background: #f9f9f9;
+  padding: 20px;
+  border-radius: 8px;
+}
+form input, form textarea {
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+form button {
+  width: 100%;
+  padding: 10px;
+  background: #2ecc71;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.map-placeholder {
+  background: #e0e0e0;
+  height: 200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+/* FAQ Accordion */
+.faq {
+  padding: 30px;
+}
+.accordion-item {
+  margin-bottom: 10px;
+}
+.accordion-header {
+  width: 100%;
+  text-align: left;
+  padding: 12px;
+  border: none;
+  background: #eee;
+  cursor: pointer;
+  font-weight: bold;
+}
+.accordion-body {
+  display: none;
+  padding: 10px;
+  background: #f9f9f9;
+  border-left: 3px solid #2ecc71;
+}
+
+/* Other Ways */
+.other-ways {
+  padding: 30px;
+  background: #f9f9f9;
+}
+.other-ways p {
+  margin: 8px 0;
+}
+
+/* Footer */
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: #22C55E;
+}

@@ -1,0 +1,92 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f9fafb;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: white;
+  border-bottom: 1px solid #eee;
+  position: relative;
+}
+.logo { font-weight: bold; color: #22C55E; font-size: 1.3rem; }
+.nav-links { display: flex; gap: 20px; list-style: none; }
+.nav-links a { text-decoration: none; color: #333; font-weight: bold; }
+.nav-links a.active { color: #22C55E; }
+.nav-right { display: flex; align-items: center; gap: 10px; }
+.nav-right input { padding: 5px 10px; border: 1px solid #ccc; border-radius: 5px; }
+
+/* Center the main content area */
+.container {
+  max-width: 900px;
+  margin: 40px auto;         /* centers horizontally */
+  text-align: center;        /* center headings, buttons */
+  padding: 0 16px;
+}
+
+/* Breathing Circle */
+.breathing { margin: 30px 0; }
+.circle {
+  width: 220px;
+  height: 220px;
+  margin: 0 auto;                 /* keep the circle centered */
+  border-radius: 50%;
+  display: flex; justify-content: center; align-items: center;
+  background: linear-gradient(135deg, #2ecc71, #f39c12);
+  color: white; font-size: 1.5rem; font-weight: bold;
+  transition: transform 0.8s ease; /* smooth grow/shrink */
+}
+
+/* Timer */
+.timer { margin: 20px 0; }
+.modes button {
+  margin: 5px; padding: 8px 15px; border: none; border-radius: 5px; background: #eee; cursor: pointer;
+}
+.modes button.active { background: #2ecc71; color: white; }
+#timeDisplay { font-size: 2.5rem; margin: 15px 0; }
+.controls button {
+  margin: 5px; padding: 8px 20px; border: none; border-radius: 5px; cursor: pointer;
+}
+#startBtn { background: #2ecc71; color: white; }
+#pauseBtn { background: #f1c40f; color: white; }
+#resetBtn { background: #e74c3c; color: white; }
+
+/* Sounds */
+.sounds button {
+  margin: 5px; padding: 10px 20px; border-radius: 6px; border: none; background: #eee; cursor: pointer;
+}
+.sounds button.active { background: #2ecc71; color: white; }
+
+/* Tracker */
+.tracker { margin: 30px auto; width: 100%; max-width: 900px; text-align: left; }
+.tracker table { width: 100%; border-collapse: collapse; margin-top: 10px; background: #fff; border-radius: 8px; overflow: hidden; }
+.tracker th, .tracker td { padding: 10px 12px; border-bottom: 1px solid #ddd; }
+.tracker thead th { background: #f3f4f6; }
+
+footer {
+    background: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    transition: color 0.2s;
+}
+
+.footer-links a:hover {
+    color: #22C55E;
+}

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calorie & Nutrition Calculator</title>
+  <link rel="stylesheet" href="/css/calculator.css">
+  <script src="/js/calculator.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🌱 GreenBite</div>
+    <nav class="nav-menu">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Healthy Recipes</a></li>
+        <li><a href="calculator.html" class="active">Calorie Calculator</a></li>
+        <li><a href="workout.html">Workout Generator</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="feedback.html">Contact & Feedback</a></li>
+      </ul>
+    </nav>
+    <div class="nav-right">
+      <input type="text" placeholder="Search recipes...">
+      <button class="btn login">Login</button>
+      <button class="btn signup">Sign Up</button>
+    </div>
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+    <!-- MAIN CONTENT -->
+  <section class="calculator">
+    <!-- FORM -->
+    <div class="form-container">
+      <h2>Your Details</h2>
+      <label>Age (years)</label>
+      <input type="number" id="age" value="30">
+
+      <label>Gender</label>
+      <div class="gender">
+        <input type="radio" name="gender" value="male" checked> Male
+        <input type="radio" name="gender" value="female"> Female
+      </div>
+
+      <label>Height (cm)</label>
+      <input type="number" id="height" value="175">
+
+      <label>Weight (kg)</label>
+      <input type="number" id="weight" value="70">
+
+      <label>Activity Level</label>
+      <select id="activity">
+        <option value="1.2">Sedentary</option>
+        <option value="1.375">Lightly Active</option>
+        <option value="1.55" selected>Moderately Active</option>
+        <option value="1.725">Very Active</option>
+        <option value="1.9">Extra Active</option>
+      </select>
+
+      <button onclick="calculateCalories()">Calculate My Needs</button>
+    </div>
+
+    <!-- RESULTS -->
+    <div class="results-container">
+      <h2>Your Results</h2>
+      <div class="results">
+        <div class="box bmr">
+          <h3 id="bmr">0</h3>
+          <p>BMR (Basal Metabolic Rate)</p>
+        </div>
+        <div class="box tdee">
+          <h3 id="tdee">0</h3>
+          <p>TDEE (Total Daily Energy Expenditure)</p>
+        </div>
+      </div>
+
+      <h3>Macronutrient Breakdown</h3>
+      <div class="macro">
+        <p>Carbohydrates: <span id="carbs">0g</span></p>
+        <div class="bar"><div id="carb-bar"></div></div>
+      </div>
+      <div class="macro">
+        <p>Protein: <span id="protein">0g</span></p>
+        <div class="bar"><div id="protein-bar"></div></div>
+      </div>
+      <div class="macro">
+        <p>Fat: <span id="fat">0g</span></p>
+        <div class="bar"><div id="fat-bar"></div></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="#">Resources</a>
+      <a href="#">Legal</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <p>&copy; 2025 GreenBite | Healthy Living for Everyone</p>
+  </footer>
+
+</body>
+</html>

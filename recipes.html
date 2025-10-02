@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Healthy Recipes</title>
+  <link rel="stylesheet" href="/css/recipes.css">
+  <script defer src="/js/recipes.js"></script>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">🌱 GreenBite</div>
+    <nav class="nav-menu">
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html" class="active">Healthy Recipes</a></li>
+        <li><a href="calculator.html">Calorie Calculator</a></li>
+        <li><a href="workout.html">Workout Generator</a></li>
+        <li><a href="mindfulness.html">Mindfulness</a></li>
+        <li><a href="feedback.html">Contact & Feedback</a></li>
+        </ul>
+    </nav>
+    <div class="nav-right">
+      <input type="text" placeholder="Search recipes...">
+      <button class="btn login">Login</button>
+      <button class="btn signup">Sign Up</button>
+    </div>
+    <!-- Hamburger -->
+    <div class="hamburger" id="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </header>
+
+  <!-- Page Title -->
+  <section class="page-header">
+    <h1>Healthy Recipes</h1>
+  </section>
+
+  <!-- Filter Buttons -->
+  <section class="filters">
+    <button class="filter-btn active" data-category="all">All</button>
+    <button class="filter-btn" data-category="breakfast">Breakfast</button>
+    <button class="filter-btn" data-category="lunch">Lunch</button>
+    <button class="filter-btn" data-category="dinner">Dinner</button>
+    <button class="filter-btn" data-category="snacks">Snacks</button>
+    <button class="filter-btn" data-category="drinks">Drinks</button>
+  </section>
+
+  <!-- Recipe Cards -->
+  <section class="recipes-grid" id="recipesGrid">
+    <!-- Each recipe card -->
+    <div class="recipe-card" data-category="breakfast">
+            <img src="/image/licensed-image (1).jpeg" alt="Avocado Toast with Egg">
+            <h3>Avocado Toast with Egg</h3>
+            <p>A simple and protein-rich breakfast with healthy fats.</p>
+            <button class="view-btn" onclick="openRecipe('avocado_toast')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="breakfast">
+            <img src="/image/licensed-image (2).jpeg" alt="Greek Yogurt Parfait">
+            <h3>Greek Yogurt Parfait</h3>
+            <p>Layered with yogurt, fresh berries, and crunchy granola.</p>
+            <button class="view-btn" onclick="openRecipe('yogurt_parfait')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="breakfast">
+            <img src="/image/1587919938272.webp" alt="Kurakkan Porridge">
+            <h3>Kurakkan Porridge</h3>
+            <p>A nutritious porridge rich in carbohydrates and calcium, often with milk or nuts for protein.</p>
+            <button class="view-btn" onclick="openRecipe('kurakkan_porridge')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="breakfast">
+            <img src="/image/licensed-image (3).jpeg" alt="Oatmeal with Almonds and Banana">
+            <h3>Oatmeal with Almonds and Banana</h3>
+            <p>A fiber-filled breakfast for sustained energy, with protein from almonds.</p>
+            <button class="view-btn" onclick="openRecipe('oatmeal')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="breakfast">
+            <img src="/image/licensed-image (4).jpeg" alt="Spinach and Feta Omelette">
+            <h3>Spinach and Feta Omelette</h3>
+            <p>A delicious omelette packed with protein, calcium, and vitamins.</p>
+            <button class="view-btn" onclick="openRecipe('omelette')">View Recipe →</button>
+        </div>
+
+        <div class="recipe-card" data-category="lunch">
+            <img src="/image/images (1).jpeg" alt="Quick Chicken Stir-fry">
+            <h3>Quick Chicken Stir-fry</h3>
+            <p>A simple stir-fry with lean protein and a variety of colorful vegetables.</p>
+            <button class="view-btn" onclick="openRecipe('chicken_stirfry')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="lunch">
+            <img src="/image/licensed-image (13).jpeg" alt="Quinoa Salad with Black Beans">
+            <h3>Quinoa Salad with Black Beans</h3>
+            <p>A complete protein meal with black beans and fiber from quinoa.</p>
+            <button class="view-btn" onclick="openRecipe('quinoa_salad')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="lunch">
+            <img src="/image/licensed-image (6).jpeg" alt="Grilled Salmon with Asparagus">
+            <h3>Grilled Salmon with Asparagus</h3>
+            <p>Rich in omega-3s, protein, and vitamins from grilled asparagus.</p>
+            <button class="view-btn" onclick="openRecipe('salmon')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="lunch">
+            <img src="/image/licensed-image (7).jpeg" alt="Lentil and Vegetable Soup">
+            <h3>Lentil and Vegetable Soup</h3>
+            <p>A comforting and filling soup, packed with plant-based protein and nutrients.</p>
+            <button class="view-btn" onclick="openRecipe('lentil_soup')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="lunch">
+            <img src="/image/licensed-image.jpeg" alt="Saag Paneer">
+            <h3>Saag Paneer</h3>
+            <p>A creamy Indian dish with spinach and fresh cheese, offering high calcium and protein.</p>
+            <button class="view-btn" onclick="openRecipe('saag_paneer')">View Recipe →</button>
+        </div>
+
+        <div class="recipe-card" data-category="dinner">
+            <img src="/image/download.jpeg" alt="Kurakkan Thalapa">
+            <h3>Kurakkan Thalapa</h3>
+            <p>A traditional Sri Lankan dumpling made from finger millet, a great source of calcium and carbs.</p>
+            <button class="view-btn" onclick="openRecipe('kurakkan_thalapa')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="dinner">
+            <img src="/image/images.jpeg" alt="Kadhai Murghi">
+            <h3>Kadhai Murghi</h3>
+            <p>A flavorful Indian-style chicken stir-fry with a blend of spices and vegetables.</p>
+            <button class="view-btn" onclick="openRecipe('kadhai_murghi')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="dinner">
+            <img src="/image/licensed-image (8).jpeg" alt="Broccoli and Tofu Stir-fry">
+            <h3>Broccoli and Tofu Stir-fry</h3>
+            <p>A plant-based dish with protein from tofu and a generous amount of vitamins from broccoli.</p>
+            <button class="view-btn" onclick="openRecipe('tofu_stirfry')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="dinner">
+            <img src="/image/licensed-image (9).jpeg" alt="Chicken and Sweet Potato Curry">
+            <h3>Chicken and Sweet Potato Curry</h3>
+            <p>A comforting curry with lean protein and complex carbohydrates.</p>
+            <button class="view-btn" onclick="openRecipe('sweet_potato_curry')">View Recipe →</button>
+        </div>
+
+        <div class="recipe-card" data-category="drinks">
+            <img src="/image/licensed-image (14).jpeg" alt="Mango Lassi">
+            <h3>Mango Lassi</h3>
+            <p>Refreshing Indian yogurt-based mango drink.</p>
+            <button class="view-btn" onclick="openRecipe('lassi')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="drinks">
+            <img src="/image/k7akvq-moringa-mint-smoothie.jpg" alt="Moringa Drink">
+            <h3>Moringa Drink</h3>
+            <p>A superfood drink made from moringa, rich in vitamins and minerals.</p>
+            <button class="view-btn" onclick="openRecipe('moringa_drink')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="drinks">
+            <img src="/image/licensed-image (10).jpeg" alt="Berry Blast Smoothie">
+            <h3>Berry Blast Smoothie</h3>
+            <p>A vibrant smoothie with berries, packed with antioxidants and vitamins.</p>
+            <button class="view-btn" onclick="openRecipe('berry_smoothie')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="snacks">
+            <img src="/image/licensed-image (11).jpeg" alt="Hard-Boiled Egg and Grapes">
+            <h3>Hard-Boiled Egg and Grapes</h3>
+            <p>A simple, protein-filled snack with a side of natural sweetness.</p>
+            <button class="view-btn" onclick="openRecipe('egg_grapes')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="snacks">
+            <img src="/image/licensed-image (5).jpeg" alt="Apple Slices with Almond Butter">
+            <h3>Apple Slices with Almond Butter</h3>
+            <p>A classic snack pairing fiber from apples with protein from almond butter.</p>
+            <button class="view-btn" onclick="openRecipe('apple_almond')">View Recipe →</button>
+        </div>
+        <div class="recipe-card" data-category="snacks">
+            <img src="/image/licensed-image (12).jpeg" alt="Chia Seed Pudding">
+            <h3>Chia Seed Pudding</h3>
+            <p>A creamy, versatile snack that's rich in fiber, protein, and calcium.</p>
+            <button class="view-btn" onclick="openRecipe('chia_pudding')">View Recipe →</button>
+        </div>
+
+  </section>
+
+  <!-- Recipe Modal -->
+  <div id="recipeModal" class="modal">
+    <div class="modal-content">
+      <span class="close" onclick="closeModal()">&times;</span>
+      <h2 id="recipeTitle"></h2>
+      <img id="recipeImage" src="" alt="">
+      <h3>Ingredients</h3>
+      <ul id="recipeIngredients"></ul>
+      <h3>Steps</h3>
+      <ol id="recipeSteps"></ol>
+      <h3>Nutrition Info</h3>
+      <table id="nutritionTable" border="1" cellpadding="5"></table>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-links">
+      <a href="#">Resources</a>
+      <a href="#">Legal</a>
+      <a href="contact.html">Contact Us</a>
+    </div>
+    <p>&copy; 2025 GreenBite | Healthy Living for Everyone</p>
+  </footer>
+
+</body>
+</html>
